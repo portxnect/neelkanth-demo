@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neelkanth Enterprises | Artisanal Indian Masalas & Pure Spices</title>
+  <meta name="description" content="Neelkanth Enterprises - Manufacturers, Wholesale & Retailers of 28+ Artisanal Authentic Spices & Masalas. FSSAI & DGFT Certified in Palghar, Maharashtra.">
+  <link rel="icon" type="image/svg+xml" href="assets/logo-icon.svg">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- CUSTOM CURSOR -->
+  <div class="custom-cursor" id="custom-cursor">
+    <div class="cursor-pill">
+      <span style="width: 6px; height: 6px; background: #FFF; border-radius: 50%;"></span>
+      <span id="cursor-text">DISCOVER</span>
+    </div>
+  </div>
+
+  <!-- SITE HEADER -->
+  <header class="site-header">
+    <div class="header-side">
+      <div class="lang-switcher">
+        <button class="lang-btn active">EN</button>
+        <button class="lang-btn">HI</button>
+      </div>
+    </div>
+
+    <div class="brand-center">
+      <a href="#">
+        <img src="assets/logo website.svg" alt="Neelkanth Spices Logo">
+      </a>
+    </div>
+
+    <div class="header-side">
+      <button class="menu-toggle" id="menu-toggle-btn" aria-label="Open Navigation Menu">
+        <span class="menu-pill">MENU</span>
+        <span class="menu-disc">❖</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- FULL-PAGE NAVIGATION DRAWER -->
+  <div class="nav-drawer" id="nav-drawer">
+    <button class="nav-drawer-close" id="nav-drawer-close">&times;</button>
+    <ul class="drawer-links">
+      <li><a href="#hero" class="drawer-link">01. Home</a></li>
+      <li><a href="#spotlight" class="drawer-link">02. Product Spotlight</a></li>
+      <li><a href="#manifesto" class="drawer-link">03. Our Heritage</a></li>
+      <li><a href="#pantry" class="drawer-link">04. The Spice Pantry (28 Spices)</a></li>
+      <li><a href="#rate-card" class="drawer-link">05. Wholesale Rate Card</a></li>
+      <li><a href="#calculator" class="drawer-link">06. Direct WhatsApp Order</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO SECTION WITH MATHEMATICALLY SEAMLESS INFINITE MARQUEE SLIDER -->
+  <section class="hero-slider-section" id="hero">
+    <!-- Spinning Circular Text Badge -->
+    <div class="spin-badge-container">
+      <svg class="spin-badge-text" viewBox="0 0 100 100">
+        <path id="circlePath" d="M 50, 50 m -37, 0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0" fill="none"/>
+        <text font-size="8.5" font-family="'Outfit', sans-serif" font-weight="700" fill="#D94E1B" letter-spacing="2">
+          <textPath href="#circlePath">NEELKANTH SPICES • 100% PURE & NATURAL • </textPath>
+        </text>
+      </svg>
+    </div>
+
+    <div class="hero-headline reveal-up">
+      <div class="hero-subtag">Artisanal Indian Heritage</div>
+      <h1 class="hero-main-title">
+        Authentic Indian Flavours &amp; Pure Spice Preserves
+      </h1>
+      <p class="hero-desc">
+        Directly from traditional stone mills to your kitchen. Handcrafted in Palghar with 100% natural ingredients, zero artificial colors, and spice content above 85%.
+      </p>
+    </div>
+
+    <!-- SEAMLESS INFINITE SLANTED MARQUEE CAROUSEL -->
+    <div class="marquee-stage reveal-fade">
+      <div class="marquee-track">
+        <!-- FIRST SET OF 7 CARDS -->
+        <div class="jar-slide-card" onclick="orderPantryItem('Biryani Masala', 20)">
+          <img src="assets/images/biryani-masala-jar.jpg" alt="Biryani Masala">
+          <div style="text-align: center;">
+            <div class="jar-slide-title">Biryani Masala</div>
+            <div class="jar-slide-hindi">बिरयानी मसाला • 250g</div>
+          </div>
+        </div>
+
+        <div class="jar-slide-card" onclick="orderPantryItem('Pav Bhaji Masala', 14)">
+          <img src="assets/images/pav-bhaji-masala-jar.jpg" alt="Pav Bhaji Masala">
+          <div style="text-align: center;">
+            <div class="jar-slide-title">Pav Bhaji Masala</div>
+            <div class="jar-slide-hindi">पाव भाजी मसाला • 250g</div>
+          </div>
+        </div>
+
+        <div class="jar-slide-card" onclick="orderPantryItem('Kanda Lasun Masala', 2)">
+          <img src="assets/images/kanda-lasun-masala-jar.jpg" alt="Kanda Lasun Masala">
+          <div style="text-align: center;">
+            <div class="jar-slide-title">Kanda Lasun</div>
+            <div class="jar-slide-hindi">कांदा लसूण मसाला • 250g</div>
+          </div>
+        </div>
+
+        <div class="jar-slide-card" onclick="orderPantryItem('Malvani Masala', 22)">
+          <img src="assets/images/malvani-masala-jar.jpg" alt="Malvani Masala">
+          <div style="text-align: center;">
+            <div class="jar-slide-title">Malvani Masala</div>
+            <div class="jar-slide-hindi">मालवणी मसाला • 250g</div>
+          </div>
+        </div>
+
+        <div class="jar-slide-card" onclick="orderPantryItem('Kitchen King Masala', 16)">
+          <img src="assets/images/kitchen-king-jar.jpg" alt="Kitchen King Masala">
+          <div style="text-align: center;">
+            <div class="jar-slide-title">Kitchen King</div>
+            <div class="jar-slide-hindi">किचन किंग मसाला • 250g</div>
+          </div>
+        </div>
+
+        <div class="jar-slide-card" onclick="orderPantryItem('Chicken Masala', 13)">
+          <img src="assets/images/chicken-masala-jar.jpg" alt="Chicken Masala">
+          <div style="text-align: center;">
+            <div class="jar-slide-title">Chicken Masala</div>
+            <div class="jar-slide-hindi">चिकन मसाला • 250g</div>
+          </div>
+        </div>
+
+        <div class="jar-slide-card" onclick="orderPantryItem('Ghati Masala', 1)">
+          <img src="assets/images/ghati-masala-jar.jpg" alt="Ghati Masala">
+          <div style="text-align: center;">
+            <div class="jar-slide-title">Ghati Masala</div>
+            <div class="jar-slide-hindi">घाटी मसाला • 250g</div>
+          </div>
+        </div>
+
+        <!-- EXACT IDENTICAL SECOND SET FOR 100% SEAMLESS LOOP -->
+        <div class="jar-slide-card" onclick="orderPantryItem('Biryani Masala', 20)">
+          <img src="assets/images/biryani-masala-jar.jpg" alt="Biryani Masala">
+          <div style="text-align: center;">
+            <div class="jar-slide-title">Biryani Masala</div>
+            <div class="jar-slide-hindi">बिरयानी मसाला • 250g</div>
+          </div>
+        </div>
+
+        <div class="jar-slide-card" onclick="orderPantryItem('Pav Bhaji Masala', 14)">
+          <img src="assets/images/pav-bhaji-masala-jar.jpg" alt="Pav Bhaji Masala">
+          <div style="text-align: center;">
+            <div class="jar-slide-title">Pav Bhaji Masala</div>
+            <div class="jar-slide-hindi">पाव भाजी मसाला • 250g</div>
+          </div>
+        </div>
+
+        <div class="jar-slide-card" onclick="orderPantryItem('Kanda Lasun Masala', 2)">
+          <img src="assets/images/kanda-lasun-masala-jar.jpg" alt="Kanda Lasun Masala">
+          <div style="text-align: center;">
+            <div class="jar-slide-title">Kanda Lasun</div>
+            <div class="jar-slide-hindi">कांदा लसूण मसाला • 250g</div>
+          </div>
+        </div>
+
+        <div class="jar-slide-card" onclick="orderPantryItem('Malvani Masala', 22)">
+          <img src="assets/images/malvani-masala-jar.jpg" alt="Malvani Masala">
+          <div style="text-align: center;">
+            <div class="jar-slide-title">Malvani Masala</div>
+            <div class="jar-slide-hindi">मालवणी मसाला • 250g</div>
+          </div>
+        </div>
+
+        <div class="jar-slide-card" onclick="orderPantryItem('Kitchen King Masala', 16)">
+          <img src="assets/images/kitchen-king-jar.jpg" alt="Kitchen King Masala">
+          <div style="text-align: center;">
+            <div class="jar-slide-title">Kitchen King</div>
+            <div class="jar-slide-hindi">किचन किंग मसाला • 250g</div>
+          </div>
+        </div>
+
+        <div class="jar-slide-card" onclick="orderPantryItem('Chicken Masala', 13)">
+          <img src="assets/images/chicken-masala-jar.jpg" alt="Chicken Masala">
+          <div style="text-align: center;">
+            <div class="jar-slide-title">Chicken Masala</div>
+            <div class="jar-slide-hindi">चिकन मसाला • 250g</div>
+          </div>
+        </div>
+
+        <div class="jar-slide-card" onclick="orderPantryItem('Ghati Masala', 1)">
+          <img src="assets/images/ghati-masala-jar.jpg" alt="Ghati Masala">
+          <div style="text-align: center;">
+            <div class="jar-slide-title">Ghati Masala</div>
+            <div class="jar-slide-hindi">घाटी मसाला • 250g</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GOVERNMENT & CERTIFICATIONS TRUST BAR (NO SPECIFIC NUMBERS) -->
+  <section class="cert-trust-strip">
+    <div class="cert-trust-container">
+      <div class="cert-item">
+        <div class="cert-icon-box">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+        </div>
+        <div class="cert-text">
+          <h5>Government Certified Exporter</h5>
+          <p>Directorate General of Foreign Trade (DGFT IEC Certified)</p>
+        </div>
+      </div>
+
+      <div class="cert-item">
+        <div class="cert-icon-box">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 11c0 3.517-1.009 6.799-2.753 9.571m-3.44-2.04l.054-.09A13.916 13.916 0 008 11a4 4 0 118 0c0 1.017-.07 2.019-.203 3m-2.118 4.844A21.88 21.88 0 0015.171 17m3.839 1.132c.645-2.266.99-4.659.99-7.132A8 8 0 004 11c0 2.473.345 4.866.99 7.132"/></svg>
+        </div>
+        <div class="cert-text">
+          <h5>FSSAI Food Safety License</h5>
+          <p>Govt Registered Food Manufacturer (FSSAI Certified)</p>
+        </div>
+      </div>
+
+      <div class="cert-item">
+        <div class="cert-icon-box">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+        </div>
+        <div class="cert-text">
+          <h5>GST Registered Enterprise</h5>
+          <p>Registered Tax Compliant Enterprise (GST Certified)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LARQ-STYLE INTERACTIVE PRODUCT SPOTLIGHT SHOWCASE -->
+  <section class="spotlight-section" id="spotlight">
+    <!-- Ambient Parallax Background Orbs -->
+    <div class="spotlight-bg-orb orb-1 parallax-bg" data-speed="0.15"></div>
+    <div class="spotlight-bg-orb orb-2 parallax-bg" data-speed="-0.12"></div>
+
+    <div class="spotlight-container reveal-up">
+      <!-- Floating Parallax 3D Spice Badges -->
+      <div class="parallax-badge p-badge-1" data-speed="-0.18">✨ Royal Mace</div>
+      <div class="parallax-badge p-badge-2" data-speed="0.22">🌿 Green Cardamom</div>
+      <div class="parallax-badge p-badge-3" data-speed="-0.14">⭐️ Star Anise</div>
+      <div class="parallax-badge p-badge-4" data-speed="0.28">🌶️ Byadgi Chilli</div>
+
+      <!-- Left Content Column -->
+      <div class="spotlight-content">
+        <span class="spotlight-tag">FEATURED SELECTION</span>
+        <h2 class="spotlight-title" id="spotlight-title">Biryani Masala</h2>
+        <div class="spotlight-hindi" id="spotlight-hindi">बिरयानी मसाला • Royal Dum Recipe</div>
+        
+        <div class="spotlight-rating" id="spotlight-rating">
+          ★ ★ ★ ★ ★ (5.0 / 140+ Wholesale Orders)
+        </div>
+        
+        <p class="spotlight-desc" id="spotlight-desc">
+          A regal blend of green cardamom, mace, star anise, nutmeg, and royal cumin. Formulated to impart rich aromatic restaurant-style fragrance to Dum Biryani.
+        </p>
+
+        <div class="spotlight-pills-group">
+          <div class="spotlight-label">Available Pack Sizes</div>
+          <div class="spotlight-weights" id="spotlight-weights-box">
+            <button class="weight-pill-btn active">250g Jar</button>
+            <button class="weight-pill-btn">500g Pack</button>
+            <button class="weight-pill-btn">1kg Pouch</button>
+          </div>
+        </div>
+
+        <button class="btn-spotlight-order" id="btn-spotlight-order-cta">
+          <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+          Order on WhatsApp
+        </button>
+      </div>
+
+      <!-- Center Big Product Jar Stage -->
+      <div class="spotlight-stage" id="spotlight-stage-container">
+        <div class="spotlight-3d-pedestal"></div>
+        <img src="assets/images/biryani-transparent.png" alt="Featured Masala Jar" id="spotlight-main-img" class="spotlight-main-img">
+      </div>
+
+      <!-- Right Vertical Thumbnails Column -->
+      <div class="spotlight-thumbs-col" id="spotlight-thumbs-container">
+        <!-- Rendered dynamically by app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- EDITORIAL BRAND MANIFESTO SECTION (PARALLAX & LUXURY ANIMATED) -->
+  <section class="manifesto-section" id="manifesto">
+    <!-- Huge Scrolling Parallax Watermark Text -->
+    <div class="manifesto-watermark" id="manifesto-watermark">NEELKANTH SPICES • ARTISANAL HERITAGE</div>
+
+    <div class="manifesto-container">
+      <div class="manifesto-quote-mark reveal-up">“</div>
+      
+      <h3 class="manifesto-quote reveal-up">
+        Hand-harvested spices, stone-ground in Palghar, preserving <span class="manifesto-highlight">authentic centuries-old Maharashtrian recipes</span> with rich natural oils &amp; aromas.
+      </h3>
+
+      <div class="manifesto-meta reveal-up" style="transition-delay: 0.2s;">
+        <div class="manifesto-glass-card">
+          <div class="manifesto-card-icon">
+            <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          </div>
+          <div class="manifesto-card-text">
+            <h4>DGFT IEC Certified</h4>
+            <p>Govt Approved Export Standard</p>
+          </div>
+        </div>
+
+        <div class="manifesto-glass-card">
+          <div class="manifesto-card-icon">
+            <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 11c0 3.517-1.009 6.799-2.753 9.571m-3.44-2.04l.054-.09A13.916 13.916 0 008 11a4 4 0 118 0c0 1.017-.07 2.019-.203 3m-2.118 4.844A21.88 21.88 0 0015.171 17m3.839 1.132c.645-2.266.99-4.659.99-7.132A8 8 0 004 11c0 2.473.345 4.866.99 7.132"/></svg>
+          </div>
+          <div class="manifesto-card-text">
+            <h4>FSSAI Certified</h4>
+            <p>100% Pure Food Safety Tested</p>
+          </div>
+        </div>
+
+        <div class="manifesto-glass-card">
+          <div class="manifesto-card-icon">
+            <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          </div>
+          <div class="manifesto-card-text">
+            <h4>Essential Oils &gt; 85%</h4>
+            <p>Maximum Natural Aroma Retention</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- "THE SPICE PANTRY" CATALOG (ALL 28 SPICES) -->
+  <section class="section" id="pantry">
+    <div class="section-header reveal-up">
+      <div class="section-tag">Artisanal Collection</div>
+      <h2 class="section-title">The Spice Pantry</h2>
+      <p style="color: var(--color-text-muted); margin-top: 10px;">Explore all 28 authentic products manufactured by Neelkanth Enterprises.</p>
+    </div>
+
+    <div class="pantry-controls reveal-up" style="transition-delay: 0.1s;">
+      <div class="pantry-search">
+        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+        <input type="text" id="pantry-search-input" placeholder="Search by masala name (e.g. Biryani, Ghati, Halad, Misal)...">
+      </div>
+
+      <div class="pantry-tabs">
+        <button class="pantry-tab active" data-cat="all">All 28 Products</button>
+        <button class="pantry-tab" data-cat="regional">Regional Specials (Malvani, Ghati, Kala)</button>
+        <button class="pantry-tab" data-cat="blended">Blended Masalas (Garam, Biryani, Chole)</button>
+        <button class="pantry-tab" data-cat="pure">Pure Powders (Turmeric, Mirchi, Dhana)</button>
+      </div>
+    </div>
+
+    <div class="pantry-grid" id="pantry-grid-container">
+      <!-- Dynamically rendered by app.js -->
+    </div>
+  </section>
+
+  <!-- WHOLESALE RATE CARD SECTION -->
+  <section class="section" id="rate-card" style="background: #F5EEE2;">
+    <div class="section-header reveal-up">
+      <div class="section-tag">Verified B2B Pricing</div>
+      <h2 class="section-title">Wholesale &amp; Retail Rate Card</h2>
+      <p style="color: var(--color-text-muted); margin-top: 10px;">Official rates issued by Neelkanth Enterprises for bulk buyers, caterers &amp; retailers.</p>
+    </div>
+
+    <div class="rate-section-box reveal-up" style="transition-delay: 0.15s;">
+      <div class="rate-grid-layout">
+        <!-- Rate Card Poster View -->
+        <div class="rate-poster-card" onclick="openLightbox('assets/images/rate-card-poster.jpg')">
+          <img src="assets/images/rate-card-poster.jpg" alt="Neelkanth Enterprises Official Rate Card Poster">
+        </div>
+
+        <!-- B2B Terms & Download -->
+        <div class="rate-terms-box">
+          <h3>Wholesale Terms &amp; Dispatch</h3>
+          <ul class="rate-terms-list">
+            <li>
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              <div><strong>Minimum Order Quantity:</strong> 10 Kg across any spice variant</div>
+            </li>
+            <li>
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              <div><strong>Advance Payment:</strong> 50% advance payment before dispatch</div>
+            </li>
+            <li>
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              <div><strong>Delivery Period:</strong> 4 to 6 business days dispatch time</div>
+            </li>
+            <li>
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              <div><strong>Taxes &amp; Logistics:</strong> GST Extra. Freight at buyer's end.</div>
+            </li>
+            <li>
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+              <div><strong>Govt Compliance:</strong> DGFT IEC Exporter • GST Registered • FSSAI Certified</div>
+            </li>
+          </ul>
+
+          <a href="https://wa.me/919152801045?text=Hi%20Nitesh%20Mishra%2C%20please%20send%20me%20the%20latest%20wholesale%20rate%20card%20details." target="_blank" class="btn-primary-artisan">
+            Request Rate PDF on WhatsApp
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIRECT WHATSAPP BULK CALCULATOR -->
+  <section class="section" id="calculator">
+    <div class="section-header reveal-up">
+      <div class="section-tag">Direct Purchase Inquiry</div>
+      <h2 class="section-title">Bulk Order WhatsApp Generator</h2>
+      <p style="color: var(--color-text-muted); margin-top: 10px;">Select your spice, quantity and location to generate an instant inquiry to owner Nitesh Mishra.</p>
+    </div>
+
+    <div class="calc-box reveal-up" style="transition-delay: 0.15s;">
+      <div class="calc-form-grid">
+        <div class="form-group-artisan">
+          <label for="calc-spice-select">Select Masala / Spice</label>
+          <select id="calc-spice-select" class="form-input-artisan">
+            <!-- Populated via JS -->
+          </select>
+        </div>
+
+        <div class="form-group-artisan">
+          <label for="calc-qty">Quantity Required</label>
+          <div style="display: flex; gap: 10px;">
+            <input type="number" id="calc-qty" class="form-input-artisan" value="10" min="1" style="flex: 1;">
+            <select id="calc-unit" class="form-input-artisan" style="width: 110px;">
+              <option value="Kg">Kg</option>
+              <option value="Jars (250g)">Jars</option>
+              <option value="Pouches (1kg)">Pouches</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group-artisan">
+          <label for="calc-name">Your Name / Business Name</label>
+          <input type="text" id="calc-name" class="form-input-artisan" placeholder="e.g. Swad Hotel / Ramesh Stores">
+        </div>
+
+        <div class="form-group-artisan">
+          <label for="calc-city">Delivery City / Address</label>
+          <input type="text" id="calc-city" class="form-input-artisan" placeholder="e.g. Nallasopara / Mumbai / Palghar">
+        </div>
+      </div>
+
+      <button class="btn-wa-large" id="btn-send-calc-wa">
+        <svg width="22" height="22" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+        Send Bulk Inquiry on WhatsApp
+      </button>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" id="about">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo website.svg" alt="Neelkanth Enterprises" style="height: 52px; filter: brightness(1.2);">
+        <p>
+          NEELKANTH ENTERPRISES<br>
+          Manufacturing, Wholesale &amp; Retailer of Authentic Spices.<br>
+          DGFT IEC Exporter • GST Registered • FSSAI Certified
+        </p>
+      </div>
+
+      <div>
+        <h4>Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#spotlight">Product Spotlight</a></li>
+          <li><a href="#manifesto">Our Heritage</a></li>
+          <li><a href="#pantry">The Spice Pantry</a></li>
+          <li><a href="#rate-card">Rate Card</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Specialties</h4>
+        <ul class="footer-links">
+          <li><a href="#spotlight">Biryani Masala</a></li>
+          <li><a href="#spotlight">Pav Bhaji Masala</a></li>
+          <li><a href="#spotlight">Kanda Lasun Masala</a></li>
+          <li><a href="#spotlight">Malvani Masala</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contact &amp; Address</h4>
+        <p style="font-size: 0.95rem; color: #FAF5ED; margin-bottom: 8px;">
+          <strong>Owner:</strong> Nitesh Mishra (+91 9152801045)
+        </p>
+        <p style="font-size: 0.9rem; color: rgba(250, 245, 237, 0.7); margin-bottom: 8px;">
+          <strong>Email:</strong> neekantenterprises@gmail.com
+        </p>
+        <p style="font-size: 0.85rem; color: rgba(250, 245, 237, 0.6); line-height: 1.5;">
+          B1, Ground Floor, Unit No. 2, Shivam Apt. Nr. Narwade School, Santosh Bhavan, Nallasopara (E), Dist. Palghar – 401209.
+        </p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div>&copy; 2026 Neelkanth Enterprises. All Rights Reserved.</div>
+      <div>DGFT IEC Registered Exporter &amp; Manufacturer</div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <a href="https://wa.me/919152801045?text=Hello%20Neelkanth%20Enterprises%2C%20I%20want%20to%20inquire%20about%20your%20spices." target="_blank" class="floating-wa" title="Chat on WhatsApp">
+    <svg width="32" height="32" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+  </a>
+
+  <!-- LIGHTBOX MODAL -->
+  <div class="lightbox-modal" id="lightbox-modal" onclick="closeLightbox()">
+    <div class="lightbox-content" onclick="event.stopPropagation()">
+      <img id="lightbox-img" src="" alt="Rate Card Full View">
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="js/app.js"></script>
+</body>
+</html>
