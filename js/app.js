@@ -82,7 +82,7 @@ const SPOTLIGHT_ITEMS = [
   }
 ];
 
-const CLIENT_WHATSAPP_NUMBER = "919152801045"; // Nitesh Mishra
+const CLIENT_WHATSAPP_NUMBER = ""; 
 let activeSpotlightIndex = 0;
 let spotlightInterval = null;
 
