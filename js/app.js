@@ -339,7 +339,7 @@ function initWhatsAppCalc() {
       const name = document.getElementById("calc-name").value || "Buyer";
       const city = document.getElementById("calc-city").value || "Mumbai / Palghar";
 
-      const message = `Hello Nitesh Mishra / Neelkanth Enterprises,\n\nBulk Order Inquiry:\n\n *Client Name*: ${name}\n *City*: ${city}\n *Masala*: ${spice}\n *Quantity*: ${qty} ${unit}\n\nPlease inform current wholesale rate.`;
+      const message = `Hello Neelkanth Enterprises,\n\nBulk Order Inquiry:\n\n *Client Name*: ${name}\n *City*: ${city}\n *Masala*: ${spice}\n *Quantity*: ${qty} ${unit}\n\nPlease inform current wholesale rate.`;
       const url = `https://wa.me/${CLIENT_WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
       window.open(url, "_blank");
     });
